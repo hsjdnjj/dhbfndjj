@@ -71,7 +71,13 @@ public class WateringTest : MonoBehaviour
                 animator.speed=((4-selfbottle.waterCount)+1+waterCount)/moveToTargetTime;
                 transform.DOMove(originalPos, moveToTargetTime).onComplete+= () =>
                 {
-                    selfbottle.Init();
+                    selfbottle.waterCount -= waterCount;
+                    if (selfbottle.waterCount < waterCount)
+                    {
+                        Debug.Log("不足下一次倒水，重置");
+                        selfbottle.waterCount = 4;
+                        selfbottle.Init();
+                    }
                 };
                 transform.DORotate(Vector3.zero, moveToTargetTime).onComplete+= () =>
                 {

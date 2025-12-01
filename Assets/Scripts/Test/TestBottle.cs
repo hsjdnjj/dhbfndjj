@@ -47,28 +47,26 @@ public class TestBottle : MonoBehaviour
 
     void Anim_FirstWaterComplete()
     {
-        waterView[3].HideEllipse();
-        waterView[2].ShowEllipse();
         waterView[3].gameObject.SetActive(false);
+        waterView[2].ShowEllipse();
+        
     }
 
     void Anim_SecondWaterComplete()
     {
-        waterView[2].HideEllipse();
-        waterView[1].ShowEllipse();
         waterView[2].gameObject.SetActive(false);
+        waterView[1].ShowEllipse();
+        
     }
 
     void Anim_ThirdWaterComplete()
     {
-        waterView[1].HideEllipse();
-        waterView[0].ShowEllipse();
         waterView[1].gameObject.SetActive(false);
+        waterView[0].ShowEllipse();
     }
 
     void Anim_AllWaterComplete()
     {
-        waterView[0].HideEllipse();
         waterView[0].gameObject.SetActive(false);
     }
 
