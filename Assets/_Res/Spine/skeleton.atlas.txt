@@ -1,0 +1,13 @@
+
+skeleton.png
+size: 461,964
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+瓶子底_0000_图层-3
+  rotate: false
+  xy: 2, 2
+  size: 457, 960
+  orig: 462, 966
+  offset: 2, 4
+  index: -1

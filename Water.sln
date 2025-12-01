@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "spine-unity-examples", "spine-unity-examples.csproj", "{fe9c555b-611d-3d22-15a5-1d7bd3e11416}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{bcaf0c8e-8c9f-c7b6-e3e6-4c53297877ed}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "spine-unity", "spine-unity.csproj", "{9c5e8f64-3938-52ad-c556-498806d31d96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "spine-unity-editor", "spine-unity-editor.csproj", "{f723268d-2bb7-b521-085d-ece6070ed19c}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{c65d459c-fe3f-1111-ec8a-0c762afc97d0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{5905c060-8f19-ff87-d750-a5341bb9c821}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "spine-unity-examples-editor", "spine-unity-examples-editor.csproj", "{d86d7dbc-e12b-aaec-236a-c904803f9325}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{fe9c555b-611d-3d22-15a5-1d7bd3e11416}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{fe9c555b-611d-3d22-15a5-1d7bd3e11416}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bcaf0c8e-8c9f-c7b6-e3e6-4c53297877ed}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bcaf0c8e-8c9f-c7b6-e3e6-4c53297877ed}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9c5e8f64-3938-52ad-c556-498806d31d96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9c5e8f64-3938-52ad-c556-498806d31d96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f723268d-2bb7-b521-085d-ece6070ed19c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f723268d-2bb7-b521-085d-ece6070ed19c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c65d459c-fe3f-1111-ec8a-0c762afc97d0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c65d459c-fe3f-1111-ec8a-0c762afc97d0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5905c060-8f19-ff87-d750-a5341bb9c821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5905c060-8f19-ff87-d750-a5341bb9c821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d86d7dbc-e12b-aaec-236a-c904803f9325}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d86d7dbc-e12b-aaec-236a-c904803f9325}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
